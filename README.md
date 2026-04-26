@@ -1,2 +1,2 @@
-# Mod-ration-MC
+# Moderation-MC
 Moderation plugin for server Hyzaria
