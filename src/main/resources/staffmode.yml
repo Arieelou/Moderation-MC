@@ -1,0 +1,61 @@
+enabled: true
+hide-armor: true
+allow-flight: true
+clear-inventory: true
+item-slot-map:
+  freeze: 0
+  inspect: 1
+  ban: 2
+  mute: 3
+  history: 4
+  random-teleport: 5
+  teleport-compass: 6
+  cps: 7
+  follow: 8
+items:
+  freeze:
+    material: PACKED_ICE
+    name: "<aqua><bold>Freeze Stick"
+    lore:
+      - "<gray>Clic droit sur un joueur"
+      - "<gray>pour le freeze instantanement."
+  inspect:
+    material: SPYGLASS
+    name: "<yellow><bold>Inspect Tool"
+    lore:
+      - "<gray>Ouvre le profil du joueur."
+  ban:
+    material: IRON_AXE
+    name: "<red><bold>Ban Hammer"
+    lore:
+      - "<gray>Sanction rapide en un clic."
+  mute:
+    material: BOOK
+    name: "<gold><bold>Mute Tool"
+    lore:
+      - "<gray>Mute rapide avec motif."
+  history:
+    material: WRITABLE_BOOK
+    name: "<light_purple><bold>Historique"
+    lore:
+      - "<gray>Consulte les sanctions."
+  random-teleport:
+    material: ENDER_PEARL
+    name: "<green><bold>Random TP"
+    lore:
+      - "<gray>Teleportation vers un joueur aleatoire."
+  teleport-compass:
+    material: COMPASS
+    name: "<aqua><bold>Teleport Compass"
+    lore:
+      - "<gray>Selectionne un joueur dans un menu."
+  cps:
+    material: BLAZE_ROD
+    name: "<red><bold>CPS Checker"
+    lore:
+      - "<gray>Affiche les clics par seconde."
+  follow:
+    material: FEATHER
+    name: "<blue><bold>Follow Player"
+    lore:
+      - "<gray>Suit un joueur discretement."
