@@ -1,0 +1,51 @@
+# Configuration generale de HyzariaMod
+
+database:
+  type: SQLITE
+  sqlite-file: data/hyzariamod.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: hyzariamod
+    username: root
+    password: password
+    parameters: "?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 2
+    connection-timeout-ms: 10000
+
+staff-dashboard:
+  page-size: 28
+  title: "<dark_gray>Tableau de bord <gradient:#7c3aed:#06b6d4>HyzariaMod</gradient>"
+
+inspection:
+  inventory-edit-enabled: false
+
+sanctions:
+  default-reason: "Aucune raison precisee"
+  default-durations:
+    mute: "30m"
+    tempban: "7d"
+
+vanish:
+  fake-join-leave: true
+  disable-pickup: true
+  disable-collision: true
+  silent-interactions: true
+
+feed:
+  enabled: true
+  show-chat: true
+  show-commands: true
+  show-joins: true
+  show-quits: true
+
+sounds:
+  dashboard-open: "BLOCK_ENDER_CHEST_OPEN"
+  alert: "BLOCK_NOTE_BLOCK_PLING"
+  sanction: "ENTITY_WITHER_HURT"
+
+performance:
+  cps-window-seconds: 10
+  alert-cooldown-seconds: 8
