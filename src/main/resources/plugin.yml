@@ -1,0 +1,65 @@
+name: HyzariaMod
+main: fr.hyzaria.hyzariamod.HyzariaModPlugin
+version: 1.0.0
+api-version: '1.21'
+authors: [ Raphaël, Bynex ]
+description: Suite de moderation premium pour Hyzaria
+
+commands:
+  staffmode:
+    description: Active ou desactive le mode staff
+    aliases: [ smod ]
+  staff:
+    description: Ouvre le tableau de bord staff
+  freeze:
+    description: Geler ou degeler un joueur
+  ban:
+    description: Bannir un joueur
+  tempban:
+    description: Bannir temporairement un joueur
+  unban:
+    description: Debannir un joueur
+  mute:
+    description: Rendre muet un joueur
+  tempmute:
+    description: Rendre muet temporairement un joueur
+  unmute:
+    description: Retirer le mute d'un joueur
+  warn:
+    description: Avertir un joueur
+  kick:
+    description: Expulser un joueur
+  invsee:
+    description: Voir l'inventaire d'un joueur
+  endersee:
+    description: Voir l'ender chest d'un joueur
+
+permissions:
+  hyzariamod.staff:
+    default: op
+  hyzariamod.staffmode:
+    default: op
+  hyzariamod.dashboard:
+    default: op
+  hyzariamod.freeze:
+    default: op
+  hyzariamod.ban:
+    default: op
+  hyzariamod.mute:
+    default: op
+  hyzariamod.warn:
+    default: op
+  hyzariamod.kick:
+    default: op
+  hyzariamod.invsee:
+    default: op
+  hyzariamod.endersee:
+    default: op
+  hyzariamod.cps:
+    default: op
+  hyzariamod.alerts:
+    default: op
+  hyzariamod.feed:
+    default: op
+  hyzariamod.vanish:
+    default: op
