@@ -1,2 +1,0 @@
-Test de mise a jour du repository via GitHub.
-Ajoute par Bynex le 2026-04-27.
